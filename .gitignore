@@ -1,19 +1,20 @@
 # Python & Training
 __pycache__/
 *.py[cod]
-*egg-info/
 .venv/
 venv/
 datasets/
 checkpoints/
 output/
-*.checkpoints
+*.ckpt
+*.wav
+*.bin
+*.safetensors
 *.wav
 
 # Voice Bianaries (Stored in Private Repo)
-voices/*.onnx
-voices/*.onnx.json
-voices/tokens.txt
+*.onnx
+*.onnx.json
 
 # Flutter & Linux Builds
 app/build/
@@ -22,5 +23,4 @@ app/.flutter-plugins*
 
 # OS & Editor
 .DS_Store
-Thumbs.db
 *.swp
